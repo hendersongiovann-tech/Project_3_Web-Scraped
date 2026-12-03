@@ -1,0 +1,6 @@
+source_url,status,records_extracted,error
+https://books.toscrape.com/,success,20,
+https://books.toscrape.com/catalogue/page-2.html,success,20,
+https://books.toscrape.com/catalogue/page-3.html,success,20,
+https://books.toscrape.com/catalogue/page-4.html,success,20,
+https://books.toscrape.com/catalogue/page-5.html,success,20,
